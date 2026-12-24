@@ -2,6 +2,19 @@
 
 **RecomPro** is an aspect-aware multilingual product recommendation system built using **FastAPI**, **PostgreSQL**, and **React (Vite)**.
 
+
+### Project Team
+
+| Role                                     | Contributor                                                    |
+| ---------------------------------        | -------------------------------------------------------------- |
+| **Team Lead, Notebook and Development ** | **Raiyan Fardin** — [@Fardin520](https://github.com/Fardin520) |
+| **Application Development**              | **Afsin Sultana** — [@Afarrobo](https://github.com/Afarrobo)   |
+| **Report & Documentation**               | **Md Sabbir Hossain**                                          |
+| **Report & Documentation**               | **Md Arif Hossain**                                            |
+
+---
+
+
 ## 🎥 Demo
 
 [▶️ Watch the RecomPro Demo ]  (https://youtu.be/KSdGAEaSRKk)
